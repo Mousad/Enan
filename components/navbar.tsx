@@ -19,7 +19,7 @@ export default function Navbar() {
   ]
 
   return (
-    <nav className="sticky top-0 z-50 backdrop-blur-md bg-white/80 border-b border-border">
+    <nav className="sticky top-0 z-50 backdrop-blur-md bg-[#fefefe] border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-14">
           {/* Logo */}
@@ -52,7 +52,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <Link
               href="/application"
-              className="bg-primary hover:bg-white/80 text-primary-foreground px-6 py-2 rounded-lg font-semibold transition-all text-sm"
+              className="bg-primary hover:bg-white text-primary-foreground px-6 py-2 rounded-lg font-semibold transition-all text-sm"
             >
               تقديم الآن
             </Link>
